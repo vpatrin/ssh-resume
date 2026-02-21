@@ -1,0 +1,22 @@
+# Binary
+ssh-resume
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# SSH host keys (generated at runtime)
+*.pem
+
+# Claude
+.claude/
+CLAUDE.md
